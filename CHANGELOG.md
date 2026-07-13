@@ -1,5 +1,15 @@
 # Changelog
 
+## `github.com/tempoxyz/mpp-go@0.3.0`
+
+### Minor Changes
+
+- Add `Hint` field to `PaymentError` problem details. `PaymentRequired`, `MalformedCredential`, and `MethodUnsupported` errors now include a default hint pointing users to wallet documentation. (by @bensandler-stripe, [#73](https://github.com/mablr/mpp-go/pull/73))
+
+### Patch Changes
+
+- Fix Tempo receipt verification so paired TransferWithMemo logs cannot reuse the same base Transfer log during deduplication. (by @BrendanRyan, [#77](https://github.com/mablr/mpp-go/pull/77))
+
 ## `github.com/tempoxyz/mpp-go@0.2.0`
 
 ### Minor Changes
